@@ -298,6 +298,7 @@ CREATE TABLE Categoria (
 
 /*Insert Tabela Categoria*/
 INSERT INTO Categoria (descricao, tipoCategoria) VALUES
+('Aporte Financeiro', 'ENTRADA'),
 ('Coleta do Culto', 'ENTRADA'),
 ('Dizimo', 'ENTRADA'),
 ('Oferta', 'ENTRADA'),
@@ -311,8 +312,7 @@ INSERT INTO Categoria (descricao, tipoCategoria) VALUES
 ('Manutenção e Conservação', 'SAIDA'),
 ('Salarios e Ajuda de Custo', 'SAIDA'),
 ('Contribuições', 'SAIDA'),
-('Transferencia Interna Enviada', 'SAIDA'),
-('Aporte Financeiro', 'ENTRADA');
+('Transferencia Interna Enviada', 'SAIDA');
 
 /*========================================================*/
 /*                       LIVRO CAIXA                      */
