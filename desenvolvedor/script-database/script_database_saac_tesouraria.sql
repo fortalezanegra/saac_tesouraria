@@ -112,18 +112,18 @@ INSERT INTO Situacao (descricao, contexto, ativo, ordem) VALUES
 ('Fechado',               'LIVRO_CAIXA',   1, 6),
 ('Reaberto',              'LIVRO_CAIXA',   1, 7),
 
-('Efetivado',             'TRANSFERENCIA', 1, 1),
-('Estornado',             'TRANSFERENCIA', 1, 2),
+('Efetivado',             'TRANSFERENCIA', 1, 8),
+('Estornado',             'TRANSFERENCIA', 1, 9),
 
-('Aguardando Pagamento',  'CONTA_PAGAR',   1, 1),
-('Pago',                  'CONTA_PAGAR',   1, 2),
+('Aguardando Pagamento',  'CONTA_PAGAR',   1, 10),
+('Pago',                  'CONTA_PAGAR',   1, 11),
 
-('Ativo',                 'ENTIDADES',     1, 1),
-('Inativo',               'ENTIDADES',     1, 2),
+('Ativo',                 'ENTIDADES',     1, 12),
+('Inativo',               'ENTIDADES',     1, 13),
 
-('Pendente',              'AUDITORIA',     1, 1),
-('Em Analise',            'AUDITORIA',     1, 2),
-('Concluida',             'AUDITORIA',     1, 3);
+('Pendente',              'AUDITORIA',     1, 14),
+('Em Analise',            'AUDITORIA',     1, 15),
+('Concluida',             'AUDITORIA',     1, 16);
 
 
 /*========================================================*/
