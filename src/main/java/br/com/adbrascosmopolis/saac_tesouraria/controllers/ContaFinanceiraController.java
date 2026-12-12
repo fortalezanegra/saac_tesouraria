@@ -1,7 +1,6 @@
 package br.com.adbrascosmopolis.saac_tesouraria.controllers;
 
 import br.com.adbrascosmopolis.saac_tesouraria.dto.conta_financeira.*;
-import br.com.adbrascosmopolis.saac_tesouraria.dto.movimento_financeiro.MovimentoFinanceiroResponseDTO;
 import br.com.adbrascosmopolis.saac_tesouraria.services.conta_financeira.ContaFinanceiraService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;

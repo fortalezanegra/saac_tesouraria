@@ -7,15 +7,15 @@
 /*############################################### AREA SINCRONISMO COM SECRETARIA ##################################*/
 
 /* Removendo banco se existir */
-DROP DATABASE IF EXISTS saac_tesouraria;
+DROP DATABASE IF EXISTS saac_tesouraria_test;
 
 /* Criando Banco de Dados */
-CREATE DATABASE saac_tesouraria
+CREATE DATABASE saac_tesouraria_test
   DEFAULT CHARACTER SET utf8mb4 
   COLLATE utf8mb4_unicode_ci;
 
 /* Selecionando Banco */
-USE saac_tesouraria;
+USE saac_tesouraria_test;
 
 /*========================================================*/
 /*                 TABELA TIPO VINCULO                    */
@@ -112,8 +112,8 @@ INSERT INTO Situacao (descricao, contexto, ativo, ordem) VALUES
 ('Fechado',               'LIVRO_CAIXA',   1, 6),
 ('Reaberto',              'LIVRO_CAIXA',   1, 7),
 
-('Efetivado',             'TRANSFERENCIA', 1, 8),
-('Estornado',             'TRANSFERENCIA', 1, 9),
+('Efetivada',             'TRANSFERENCIA', 1, 8),
+('Estornada',             'TRANSFERENCIA', 1, 9),
 
 ('Aguardando Pagamento',  'CONTA_PAGAR',   1, 10),
 ('Pago',                  'CONTA_PAGAR',   1, 11),
@@ -150,8 +150,8 @@ CREATE TABLE CentroCusto (
 
 /*Insert Tabela Centro Custo*/
 INSERT INTO CentroCusto (congregacaoId, tipoCentro, descricao, situacaoId) VALUES
-(001, 'MATRIZ', 'Tesouraria Matriz', 12),
-(007, 'FILIAL', 'Tesouraria Parque Ether 2', 12);
+(001, 'MATRIZ', 'Tesouraria - Matriz', 12),
+(007, 'FILIAL', 'Tesouraria - Parque Ether 2', 12);
 
 /*========================================================*/
 /*                        CAMPANHA                        */
